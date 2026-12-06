@@ -1,0 +1,129 @@
+/* General background */
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #8FD6BBFF;
+}
+
+.main-background {
+    -fx-background-color: #92c5aa;
+}
+
+/* Main labels */
+.label {
+    -fx-text-fill: #0a291d;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.page-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0a291d;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #217857;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 9px 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #15513a;
+}
+
+.button:pressed {
+    -fx-background-color: #0a291d;
+}
+
+/* Text fields */
+.text-field, .password-field {
+    -fx-background-color: #dbf0e8;
+    -fx-border-color: #D8DEE8;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-padding: 8px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #218C74;
+    -fx-border-width: 1.5px;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #dbf0e8;
+    -fx-border-color: #D8DEE8;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+}
+
+/* DatePicker */
+.date-picker {
+    -fx-background-color: #dbf0e8;
+}
+
+.table-view {
+    -fx-background-color: #dbf0e8;
+    -fx-background-radius: 12px;
+    -fx-border-color: #DCE3EA;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+}
+
+/*Tables*/
+/* Header */
+.table-view .column-header-background {
+    -fx-background-color: #263445;
+}
+
+.table-view .column-header {
+    -fx-background-color: #263445;
+    -fx-size: 40px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Rows */
+.table-view .table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 38px;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #F4F6F9;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #E8F4F0;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #BFE5D9;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #263445;
+    -fx-font-size: 12px;
+    -fx-alignment: CENTER;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: #dbf0e8;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: #E5E9EF;
+    -fx-padding: 15px;
+}
+
+

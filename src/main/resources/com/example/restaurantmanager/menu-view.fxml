@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="880.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.MenuController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="60.0" styleClass="page-title" text="♨ ΜΕΝΟΥ ΕΣΤΙΑΤΟΡΙΟΥ" />
+
+        <Button layoutX="868.0" layoutY="125.0" onAction="#addMenuItem" style="-fx-background-color: #285943; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 8px;" text="+ Νέο Προϊόν" />
+
+        <Button layoutX="860.0" layoutY="185.0" onAction="#editMenuItem" style="-fx-background-color: #e5a13a; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 8px;" text="🖍 Επεξεργασία" />
+
+        <Button layoutX="872.0" layoutY="245.0" onAction="#deleteMenuItem" style="-fx-background-color: #c71724; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 8px;" text="🗑 Διαγραφή" />
+
+
+        <AnchorPane layoutX="35.0" layoutY="125.0" prefHeight="510.0" prefWidth="780.0" styleClass="card">
+
+            <children>
+
+                <Label layoutX="20.0" layoutY="20.0" text="Κατάλογος Προϊόντων" />
+
+                <ComboBox fx:id="categorySearchCombo" layoutX="20.0" layoutY="50.0" prefWidth="180.0" promptText="Επιλογή κατηγορίας" />
+
+                <Button layoutX="215.0" layoutY="50.0" onAction="#searchByCategory" prefWidth="115.0" style="-fx-background-color: #86e835; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="Αναζήτηση" />
+
+                <Button layoutX="345.0" layoutY="50.0" onAction="#clearCategorySearch" prefHeight="35.0" prefWidth="126.0" style="-fx-background-color: #888888; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="🗑 Καθαρισμός" />
+
+                <TableView fx:id="menuTable" layoutX="15.0" layoutY="95.0" prefHeight="395.0" prefWidth="750.0">
+
+                    <columns>
+
+                        <TableColumn fx:id="idColumn" prefWidth="45.0" text="ID" />
+
+                        <TableColumn fx:id="nameColumn" prefWidth="155.0" text="Όνομα Προϊόντος" />
+
+                        <TableColumn fx:id="categoryColumn" prefWidth="115.0" text="Κατηγορία" />
+
+                        <TableColumn fx:id="descriptionColumn" prefWidth="190.0" text="Περιγραφή" />
+
+                        <TableColumn fx:id="priceColumn" prefWidth="90.0" text="Τιμή (€)" />
+
+                        <TableColumn fx:id="availabilityColumn" prefWidth="150.0" text="Διαθεσιμότητα" />
+
+                    </columns>
+
+                </TableView>
+
+            </children>
+        </AnchorPane>
+
+    </children>
+
+</AnchorPane>

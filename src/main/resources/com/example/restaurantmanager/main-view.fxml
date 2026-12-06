@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1100.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.MainController">
+
+    <children>
+
+        <!-- ΑΡΙΣΤΕΡΗ ΜΠΑΡΑ -->
+        <AnchorPane prefWidth="220.0" styleClass="main-background" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+            <Label layoutX="25.0" layoutY="30.0" style="-fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="RESTAURANT" />
+
+            <Label layoutX="25.0" layoutY="57.0" style="-fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="MANAGER" />
+
+            <Button id="bt1" fx:id="bt1" layoutX="20.0" layoutY="131.0" onAction="#showTables" prefWidth="180.0" styleClass="button" text="┳┳  Τραπέζια" />
+
+            <Button id="bt3" fx:id="bt3" layoutX="20.0" layoutY="252.0" onAction="#showReservations" prefWidth="180.0" styleClass="button" text="🔔 Κρατήσεις" />
+
+            <Button id="bt4" fx:id="bt4" layoutX="20.0" layoutY="315.0" onAction="#showOrders" prefWidth="180.0" styleClass="button" text="📝 Παραγγελίες" />
+
+            <Button id="bt" fx:id="bt6" layoutX="20.0" layoutY="475.0" onAction="#showMenu" prefWidth="180.0" styleClass="button" text="♨   Μενού" />
+
+            <Button id="bt2" fx:id="bt2" layoutX="20.0" layoutY="191.0" onAction="#showCustomers" prefWidth="180.0" styleClass="button" text="👤 Πελάτες" />
+
+            <Button id="bt5" fx:id="bt5" layoutX="20.0" layoutY="374.0" onAction="#showPayments" prefWidth="180.0" styleClass="button" text="€   Πληρωμές" />
+
+            <Button id="bt7" fx:id="bt7" layoutX="20.0" layoutY="571.0" onAction="#showHistory" prefWidth="180.0" styleClass="button" text="🔍 Ιστορικό" />
+
+        </AnchorPane>
+
+        <!-- ΚΕΝΤΡΙΚΗ ΠΕΡΙΟΧΗ -->
+        <AnchorPane fx:id="contentArea" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="220.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+
+    </children>
+
+</AnchorPane>

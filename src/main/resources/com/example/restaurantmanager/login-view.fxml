@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefWidth="1100.0" prefHeight="720.0"
+           stylesheets="@main.css"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.restaurantmanager.LoginController">
+
+    <children>
+        <Button layoutX="764.0" layoutY="1.0" mnemonicParsing="false" onAction="#closeWindow" text="ΕΞΟΔΟΣ" textFill="#d72222" />
+
+        <VBox alignment="CENTER" spacing="20"
+              prefWidth="420" prefHeight="390"
+              maxWidth="420" maxHeight="390"
+              style="-fx-background-color: white; -fx-background-radius: 18; -fx-padding: 30;">
+
+            <Label text="RESTAURANT MANAGER"
+                   style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #285943;"/>
+
+            <Label text="Σύνδεση εργαζομένου"
+                   style="-fx-font-size: 17px; -fx-text-fill: #555555;"/>
+
+            <Label text="Επιλέξτε το όνομά σας"
+                   style="-fx-font-size: 13px; -fx-text-fill: #777777;"/>
+
+            <ComboBox fx:id="employeeComboBox"
+                      promptText="Επιλογή εργαζομένου"
+                      prefWidth="280"
+                      prefHeight="42"/>
+
+            <Button text="ΣΥΝΔΕΣΗ"
+                    onAction="#login"
+                    prefWidth="280"
+                    prefHeight="45"
+                    style="-fx-background-color: #285943; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+
+            <Label fx:id="messageLabel"
+                   text=""
+                   style="-fx-text-fill: #C0392B; -fx-font-size: 12px;"/>
+
+        </VBox>
+
+    </children>
+</StackPane>
+

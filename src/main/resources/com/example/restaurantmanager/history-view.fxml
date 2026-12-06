@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="880.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.HistoryController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="60.0" styleClass="page-title" text="🔍 ΙΣΤΟΡΙΚΟ ΕΝΕΡΓΕΙΩΝ" />
+
+        <AnchorPane layoutX="35.0" layoutY="125.0" prefHeight="510.0" prefWidth="810.0" styleClass="card">
+
+            <children>
+
+                <Label layoutX="20.0" layoutY="20.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="Αρχείο Καταγραφής" />
+
+                <TableView fx:id="historyTable" layoutX="15.0" layoutY="65.0" prefHeight="425.0" prefWidth="877.0">
+
+
+
+                    <columns>
+                        <TableColumn fx:id="tableColumn" prefWidth="110.0" text="Πίνακας" />
+
+                        <TableColumn fx:id="operationColumn" prefWidth="110.0" text="Ενέργεια" />
+
+                        <TableColumn fx:id="dateColumn" prefWidth="150.0" text="Ημερομηνία" />
+
+                        <TableColumn fx:id="userColumn" prefWidth="100.0" text="Χρήστης" />
+
+                        <TableColumn fx:id="detailsColumn" prefWidth="400.0" text="Λεπτομέρειες" />
+                    </columns>
+
+
+                </TableView>
+
+            </children>
+        </AnchorPane>
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="720.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.OrderItemsController">
+
+    <children>
+
+        <Label layoutX="25.0" layoutY="20.0" styleClass="page-title" text="ΠΡΟΪΟΝΤΑ ΠΑΡΑΓΓΕΛΙΑΣ" />
+
+        <TableView fx:id="itemsTable" layoutX="25.0" layoutY="75.0" prefHeight="290.0" prefWidth="655.0">
+
+            <columns>
+                <TableColumn fx:id="productColumn" prefWidth="240.0" text="Προϊόν" />
+                <TableColumn fx:id="quantityColumn" prefWidth="100.0" text="Ποσότητα" />
+                <TableColumn fx:id="priceColumn" prefWidth="130.0" text="Τιμή (€)" />
+                <TableColumn fx:id="subtotalColumn" prefWidth="180.0" text="Υποσύνολο (€)" />
+            </columns>
+
+        </TableView>
+
+        <Label layoutX="430.0" layoutY="385.0" text="ΣΥΝΟΛΟ:" />
+
+        <Label fx:id="totalLabel" layoutX="535.0" layoutY="385.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="0.00 €" />
+
+        <Button layoutX="25.0" layoutY="435.0" onAction="#addItem" style="-fx-background-color: #285943; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="+ Προσθήκη προϊόντος" />
+
+        <Button layoutX="220.0" layoutY="435.0" onAction="#removeItem" style="-fx-background-color: #c71724; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="❌  Αφαίρεση προϊόντος" />
+
+        <Button layoutX="590.0" layoutY="435.0" onAction="#closeWindow" style="-fx-background-color: #888888; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="Κλείσιμο" />
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="650.0" prefWidth="950.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.TableDetailsController">
+
+    <children>
+
+        <!-- ΕΠΙΚΕΦΑΛΙΔΑ -->
+        <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="100.0" style="-fx-background-color: white;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+
+            <Label fx:id="tableTitle" layoutX="35.0" layoutY="45.0" style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="ΤΡΑΠΕΖΙ" />
+
+            <Button layoutX="820.0" layoutY="30.0" mnemonicParsing="false" onAction="#closeWindow" text="ΕΞΟΔΟΣ" />
+
+        </AnchorPane>
+
+        <!-- ΣΤΟΙΧΕΙΑ ΚΡΑΤΗΣΗΣ -->
+        <AnchorPane layoutX="30.0" layoutY="125.0" prefHeight="180.0" prefWidth="420.0" style="-fx-background-color: white; -fx-background-radius: 12px;">
+
+            <Label layoutX="20.0" layoutY="15.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="ΣΤΟΙΧΕΙΑ ΚΡΑΤΗΣΗΣ" />
+
+            <Label layoutX="20.0" layoutY="60.0" text="Πελάτης:" />
+            <Label fx:id="customerName" layoutX="130.0" layoutY="60.0" text="-" />
+
+            <Label layoutX="20.0" layoutY="95.0" text="Τηλέφωνο:" />
+            <Label fx:id="customerPhone" layoutX="144.0" layoutY="95.0" text="-" />
+
+            <Label layoutX="20.0" layoutY="130.0" text="Άτομα:" />
+            <Label fx:id="numberOfPeople" layoutX="130.0" layoutY="130.0" text="-" />
+
+        </AnchorPane>
+
+        <!-- ΚΑΤΑΣΤΑΣΗ ΤΡΑΠΕΖΙΟΥ -->
+        <AnchorPane layoutX="480.0" layoutY="125.0" prefHeight="180.0" prefWidth="420.0" style="-fx-background-color: white; -fx-background-radius: 12px;">
+
+            <Label layoutX="20.0" layoutY="15.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="ΚΑΤΑΣΤΑΣΗ" />
+
+            <Label layoutX="20.0" layoutY="65.0" text="Κατάσταση τραπεζιού:" />
+            <Label fx:id="tableStatus" layoutX="263.0" layoutY="65.0" text="-" />
+
+            <Label layoutX="20.0" layoutY="105.0" text="Κατάσταση κράτησης:" />
+            <Label fx:id="reservationStatus" layoutX="260.0" layoutY="105.0" text="-" />
+
+        </AnchorPane>
+
+        <!-- ΠΑΡΑΓΓΕΛΙΕΣ -->
+        <AnchorPane layoutX="30.0" layoutY="330.0" prefHeight="220.0" prefWidth="870.0" style="-fx-background-color: white; -fx-background-radius: 12px;">
+
+            <Label layoutX="20.0" layoutY="15.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="ΠΑΡΑΓΓΕΛΙΕΣ" />
+
+            <TableView fx:id="orderItemsTable" layoutX="30.0" layoutY="50.0" prefHeight="150.0" prefWidth="800.0">
+
+                <columns>
+                    <TableColumn fx:id="itemColumn" prefWidth="350.0" text="Προϊόν" />
+                    <TableColumn fx:id="quantityColumn" prefWidth="150.0" text="Ποσότητα" />
+                    <TableColumn fx:id="priceColumn" prefWidth="150.0" text="Τιμή" />
+                    <TableColumn fx:id="subtotalColumn" prefWidth="150.0" text="Σύνολο" />
+                </columns>
+
+            </TableView>
+
+        </AnchorPane>
+
+        <!-- ΣΥΝΟΛΟ -->
+        <Label layoutX="620.0" layoutY="575.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="ΣΥΝΟΛΟ:" />
+
+        <Label fx:id="totalAmount" layoutX="750.0" layoutY="575.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="0.00 €" />
+
+        <Label layoutX="620.0" layoutY="610.0" text="Πληρωμή:" />
+        <Label fx:id="paymentStatus" layoutX="750.0" layoutY="610.0" style="-fx-font-weight: bold;" text="-" />
+
+    </children>
+
+</AnchorPane>

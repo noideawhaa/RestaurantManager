@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="880.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.OrdersController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="60.0" styleClass="page-title" text="📝 ΠΑΡΑΓΓΕΛΙΕΣ" />
+
+        <Button layoutX="833.0" layoutY="125.0" onAction="#addOrder" style="-fx-background-color: #285943; -fx-text-fill: white; -fx-background-radius: 8px;" text="+ Νέα Παραγγελία" />
+
+        <Button layoutX="841.0" layoutY="185.0" onAction="#editOrder" style="-fx-background-color: #e5a13a; -fx-text-fill: white; -fx-background-radius: 8px;" text="🖍Επεξεργασία" />
+
+        <Button layoutX="851.0" layoutY="246.0" onAction="#deleteOrder" style="-fx-background-color: #c71724; -fx-text-fill: white; -fx-background-radius: 8px;" text="🗑 Διαγραφή" />
+
+        <Button layoutX="818.0" layoutY="305.0" onAction="#manageItems" style="-fx-background-color: #70acff; -fx-text-fill: white; -fx-background-radius: 8px;" text="Προϊόντα παραγγελίας" />
+
+
+        <AnchorPane layoutX="35.0" layoutY="125.0" prefHeight="550.0" prefWidth="730.0" styleClass="card">
+
+            <children>
+
+                <Label layoutX="18.0" layoutY="11.0" text="Λίστα Παραγγελιών" />
+
+                <DatePicker fx:id="startDateField" layoutX="15.0" layoutY="45.0" prefWidth="180.0" promptText="Από ημερομηνία" />
+
+                <DatePicker fx:id="endDateField" layoutX="204.0" layoutY="45.0" prefWidth="180.0" promptText="Έως ημερομηνία" />
+
+                <Button layoutX="393.0" layoutY="45.0" onAction="#searchOrdersByDate" style="-fx-background-color: #86e835; -fx-text-fill: white; -fx-background-radius: 7px;" text="Αναζήτηση" />
+
+                <Button layoutX="520.0" layoutY="45.0" onAction="#clearOrderDateSearch" style="-fx-background-color: #777777; -fx-text-fill: white; -fx-background-radius: 7px;" text="🗑 Καθαρισμός" />
+
+                <TableView fx:id="ordersTable" layoutX="16.0" layoutY="85.0" prefHeight="450.0" prefWidth="705.0">
+
+                    <columns>
+                        <TableColumn fx:id="idColumn" prefWidth="45.0" text="ID" />
+                        <TableColumn fx:id="tableColumn" prefWidth="65.0" text="Τραπέζι" />
+                        <TableColumn fx:id="customerColumn" prefWidth="125.0" text="Πελάτης" />
+                        <TableColumn fx:id="employeeColumn" prefWidth="115.0" text="Υπάλληλος" />
+                        <TableColumn fx:id="dateColumn" prefWidth="145.0" text="Ημερομηνία" />
+                        <TableColumn fx:id="totalColumn" prefWidth="105.0" text="Σύνολο (€)" />
+                        <TableColumn fx:id="statusColumn" prefWidth="100.0" text="Κατάσταση" />
+                    </columns>
+
+                </TableView>
+
+            </children>
+        </AnchorPane>
+
+    </children>
+</AnchorPane>

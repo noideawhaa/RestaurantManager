@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="880.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.PaymentsController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="60.0" styleClass="page-title" text="€ ΠΛΗΡΩΜΕΣ" />
+
+        <Button layoutX="726.0" layoutY="125.0" onAction="#addPayment" prefHeight="35.0" prefWidth="140.0" style="-fx-background-color: #285943; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="+ Νέα Πληρώμη" />
+
+        <Button layoutX="727.0" layoutY="186.0" onAction="#editPayment" prefHeight="35.0" prefWidth="137.0" style="-fx-background-color: #e5a13a; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="🖍 Επεξεργασία" />
+
+        <Button layoutX="740.0" layoutY="246.0" onAction="#deletePayment" prefHeight="35.0" prefWidth="111.0" style="-fx-background-color: #c71724; -fx-text-fill: #ffffff; -fx-background-radius: 8px;" text="🗑 Διαγραφή" />
+
+        <AnchorPane layoutX="34.0" layoutY="125.0" prefHeight="510.0" prefWidth="650.0" styleClass="card">
+
+            <children>
+
+                <Label layoutX="20.0" layoutY="10.0" text="Λίστα Πληρωμών" />
+
+                <ComboBox fx:id="revenueMethodCombo" layoutX="20.0" layoutY="40.0" prefWidth="120.0" promptText="Τρόπος" />
+
+                <Button layoutX="150.0" layoutY="35.0" onAction="#searchRevenue" prefHeight="35.0" prefWidth="193.0" style="-fx-background-color: #357558; -fx-text-fill: white; -fx-background-radius: 8px;" text="Υπολογισμός εσόδων" />
+                <Label fx:id="revenueResultLabel" layoutX="355.0" layoutY="43.0" prefWidth="260.0" style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #285943;" text="Επίλεξε τρόπο πληρωμής." />
+
+                <TableView fx:id="paymentsTable" layoutX="15.0" layoutY="80.0" prefHeight="400.0" prefWidth="618.0">
+
+
+                    <columns>
+                        <TableColumn fx:id="idColumn" prefWidth="55.0" text="ID" />
+                        <TableColumn fx:id="orderColumn" prefWidth="95.0" text="Παραγγελία" />
+                        <TableColumn fx:id="dateColumn" prefWidth="135.0" text="Ημερομηνία" />
+                        <TableColumn fx:id="amountColumn" prefWidth="95.0" text="Ποσό (€)" />
+                        <TableColumn fx:id="methodColumn" prefWidth="115.0" text="Τρόπος" />
+                        <TableColumn fx:id="statusColumn" prefWidth="115.0" text="Κατάσταση" />
+                    </columns>
+
+
+                </TableView>
+
+            </children>
+        </AnchorPane>
+
+    </children>
+</AnchorPane>

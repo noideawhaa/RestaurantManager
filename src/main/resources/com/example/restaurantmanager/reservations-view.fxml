@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="880.0" stylesheets="@main.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurantmanager.ReservationController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="60.0" styleClass="page-title" text="🔔 ΚΡΑΤΗΣΕΙΣ" />
+
+        <Button layoutX="770.0" layoutY="125.0" onAction="#addReservation" style="-fx-background-color: #285943; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="+ Νέα Κράτηση" />
+
+        <Button layoutX="768.0" layoutY="185.0" onAction="#editReservation" style="-fx-background-color: #e5a13a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="🖍 Επεξεργασία" />
+
+        <Button layoutX="784.0" layoutY="244.0" onAction="#markSeated" style="-fx-background-color: #1f0aff; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="💺SEATED" />
+
+        <Button layoutX="760.0" layoutY="365.0" onAction="#markCompleted" style="-fx-background-color: #89eddc; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="✓ Ολοκληρώθηκε" />
+
+        <Button layoutX="765.0" layoutY="425.0" onAction="#markNoShow" style="-fx-background-color: #777777; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="Δεν εμφανίστηκε" />
+
+        <Button layoutX="778.0" layoutY="305.0" onAction="#cancelReservation" style="-fx-background-color: #c71724; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8px;" text="❌ Ακύρωση" />
+
+        <AnchorPane layoutX="35.0" layoutY="125.0" prefHeight="528.0" prefWidth="707.0" styleClass="card">
+
+            <children>
+
+                <DatePicker fx:id="availabilityDateField" layoutX="15.0" layoutY="85.0" prefWidth="160.0" promptText="Ημερομηνία" />
+
+                <TextField fx:id="availabilityStartField" layoutX="185.0" layoutY="85.0" prefWidth="85.0" promptText="Από HH:mm" />
+
+                <TextField fx:id="availabilityEndField" layoutX="280.0" layoutY="85.0" prefWidth="85.0" promptText="Έως HH:mm" />
+
+                <Button layoutX="375.0" layoutY="85.0" onAction="#searchAvailableTables" style="-fx-background-color: #397B55; -fx-text-fill: white; -fx-background-radius: 7px;" text="Ελεύθερα τραπέζια" />
+
+                <Label layoutX="15.0" layoutY="10.0" text="Λίστα Κρατήσεων" />
+
+
+                <TableView fx:id="reservationsTable" layoutX="15.0" layoutY="130.0" prefHeight="360.0" prefWidth="661.0">
+
+                    <columns>
+
+                        <TableColumn fx:id="idColumn" prefWidth="45.0" text="ID" />
+
+                        <TableColumn fx:id="customerColumn" prefWidth="145.0" text="Πελάτης" />
+
+                        <TableColumn fx:id="tableColumn" prefWidth="65.0" text="Τραπέζι" />
+
+                        <TableColumn fx:id="dateColumn" prefWidth="105.0" text="Ημερομηνία" />
+
+                        <TableColumn fx:id="timeColumn" prefWidth="110.0" text="Ώρες" />
+
+                        <TableColumn fx:id="peopleColumn" prefWidth="65.0" text="Άτομα" />
+
+                        <TableColumn fx:id="statusColumn" prefWidth="120.0" text="Κατάσταση" />
+
+                    </columns>
+
+                </TableView>
+      
+              <TextField fx:id="customerSearchField" layoutX="14.0" layoutY="37.0" prefWidth="250.0" promptText="Αναζήτηση πελάτη..." style="-fx-background-radius: 7px;" />
+      
+              <Button layoutX="280.0" layoutY="36.0" onAction="#searchReservations" style="-fx-background-color: #86e835; -fx-text-fill: white; -fx-background-radius: 7px;" text="Αναζήτηση" />
+      
+              <Button layoutX="417.0" layoutY="36.0" onAction="#clearReservationSearch" style="-fx-background-color: #777777; -fx-text-fill: white; -fx-background-radius: 7px;" text="🗑 Καθαρισμός" />
+
+            </children>
+
+        </AnchorPane>
+
+          <Button layoutX="780.0" layoutY="620.0" onAction="#deleteReservation" style="-fx-background-color: #777777; -fx-text-fill: white; -fx-background-radius: 7px;" text="🗑 Διαγραφή" />
+
+    </children>
+
+</AnchorPane>
